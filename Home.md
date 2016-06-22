@@ -52,7 +52,7 @@ Conditions:
 
 
 ## Flow#2: Decision
-![](https://github.com/tmjeee/Workflow/blob/master/wiki/resources/flow%231.png)
+![](https://github.com/tmjeee/Workflow/blob/master/wiki/resources/flow%232.png)
 
 ```
    Input input = new Input.Builder().build();
