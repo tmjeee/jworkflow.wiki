@@ -39,4 +39,29 @@
         .build(); 
 ```
 
+## Workflow with nested decision/tasks
+```
+  Workflow workflow =
+            new WorkflowBuilder()
+                .doTask("task1", (t)->{})
+                .decide("decision1",
+                    when("opt1").doTask("task2", (t)->{}),
+                    when("opt2")
+                        .doTask("task3", (t)->{})
+                        .doTask("task4", (t)->{})
+                        .doTask("task5", (t)->{})
+                        .doGoTo("task1")
+                )
+                .build();
+```
 
+## Save workflow
+```
+
+```
+
+
+## Load Workflow
+```
+
+```
