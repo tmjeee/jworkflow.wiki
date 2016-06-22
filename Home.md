@@ -123,3 +123,20 @@ Conditions:
 ```
 
 ## Flow#3: Decision & Loop
+![](https://github.com/tmjeee/Workflow/blob/master/wiki/resources/flow%233.png)
+
+```
+ Input input = new Input.Builder().build();
+ Workflow workflow =
+      new WorkflowBuilder()
+          .doTask("task1", (t)->{})
+          .decide("decision1",
+              when("opt1").doTask("task1", (t)->{}),
+              when("opt2").doTask("task2", (t)->{}).doGoTo("task1")
+          )
+          .build();
+```
+
+```
+ 
+```
