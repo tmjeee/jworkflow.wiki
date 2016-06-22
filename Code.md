@@ -55,6 +55,14 @@
                 .build();
 ```
 
+
+## Print workflow in console
+```
+ wokflow.prettyPrintFlowDiagram();
+```
+
+
+
 ## Save workflow
 ```
 
