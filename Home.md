@@ -10,6 +10,7 @@
                 .doTask("task1", (t)->{})
                 .doTask("task2", (t)->{})
                 .build();
+ workflow.prettyPrintFlowDiagram();
 ```
 
 ```
