@@ -1,4 +1,3 @@
-# Flow
 
 ## Flow 1: Sequential 
 ![](https://github.com/tmjeee/Workflow/blob/master/wiki/resources/flow%231.png)
