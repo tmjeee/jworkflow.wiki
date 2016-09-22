@@ -73,3 +73,18 @@
 ```
 
 ```
+
+## Query workflow
+```
+Input input = new Input.Builder();
+Workflow workflow = ...
+
+if (workflow.hasNextStep()) {
+   input.setResult(...); 
+   WorkflowStep step = workflow.next(input);
+   
+   ...
+}
+
+
+```
